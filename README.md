@@ -1,3 +1,11 @@
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ef72d771-f998-4d5d-916b-40a8b0b5d74e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e2e10715-10cf-4445-ad44-a654aa5b8274" />
+
+For Preview can visit : https://notecoffee.vercel.app/
+
+
 # NoteCoffee - Premium Coffee Shop Website
 
 NoteCoffee is a modern and visually appealing website designed for a premium coffee shop. It focuses on providing a smooth user experience with elegant animations and a responsive layout to showcase the coffee shop's unique atmosphere and menu.
